@@ -25,7 +25,7 @@ All main data structures are built from scratch, without using Java's ready-made
 ## Technologies
 
 - Java
-- [GUI: Swing or JavaFX]
+- [GUI: Swing]
 - MySQL
 - JDBC (to connect Java with MySQL)
 
